@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#20392e">
+  <title>Resumo do planejamento | EntreSaldo</title>
+  <link rel="icon" href="assets/marca.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/tailwind.css">
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+  <svg class="sprite" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+      <symbol id="i-home" viewBox="0 0 24 24"><path d="M3 10l9-7 9 7v11h-6v-7H9v7H3Z"/></symbol>
+      <symbol id="i-list" viewBox="0 0 24 24"><path d="M5 3h14v18H5z M8 8h8m-8 4h8m-8 4h4"/></symbol>
+      <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 4v16M4 12h16"/></symbol>
+      <symbol id="i-chart" viewBox="0 0 24 24"><path d="M3 3v17h18M6 15l5-6 3 3 6-7"/></symbol>
+      <symbol id="i-compass" viewBox="0 0 24 24"><path d="M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0z M15.5 8.5l-2 5-5 2 2-5z"/></symbol>
+      <symbol id="i-bank" viewBox="0 0 24 24"><path d="M2 8l10-6 10 6H2zm2 13h16M6 10v8m4-8v8m4-8v8m4-8v8"/></symbol>
+      <symbol id="i-help" viewBox="0 0 24 24"><path d="M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0z M9 9a3 3 0 0 1 6 0c0 2-3 2.5-3 5m0 2v1"/></symbol>
+      <symbol id="i-check" viewBox="0 0 24 24"><path d="M20 11a8 8 0 1 1-3-6m-9 5 4 4 8-9"/></symbol>
+      <symbol id="i-bell" viewBox="0 0 24 24"><path d="M5 17h14l-2-4V9a5 5 0 0 0-10 0v4zm5 3h4"/></symbol>
+      <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></symbol>
+      <symbol id="i-wallet" viewBox="0 0 24 24"><path d="M4 5h13v3H7a3 3 0 0 1-3-3v13a2 2 0 0 0 2 2h14V8h-3m3 5h-5v4h5"/></symbol>
+      <symbol id="i-up" viewBox="0 0 24 24"><path d="M12 20V4m-7 7 7-7 7 7"/></symbol>
+      <symbol id="i-receipt" viewBox="0 0 24 24"><path d="M6 3h12v18l-3-2-3 2-3-2-3 2z M9 8h6m-6 4h5"/></symbol>
+      <symbol id="i-cal" viewBox="0 0 24 24"><path d="M4 5h16v15H4z M8 3v4m8-4v4M4 10h16"/></symbol>
+      <symbol id="i-info" viewBox="0 0 24 24"><path d="M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0z M12 11v5m0-9v1"/></symbol>
+      <symbol id="i-menu" viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18"/></symbol>
+      <symbol id="i-close" viewBox="0 0 24 24"><path d="M5 5l14 14m0-14L5 19"/></symbol>
+    </defs>
+  </svg>
+  <a class="skip" href="#conteudo">Ir para o conteúdo</a>
+  <aside class="sidebar flex flex-col" aria-label="Menu principal">
+    <div class="brand flex items-center gap-2">
+      <img src="assets/marca.svg" width="33" height="33" alt="">
+      <div><strong>EntreSaldo</strong><small>Planejamento financeiro</small></div>
+    </div>
+    <nav class="desktop-nav" aria-label="Planejamento">
+      <p class="eyebrow">Planejamento</p>
+      <a href="#conteudo" class="active" aria-current="page"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-home"/></svg>Visão geral</a>
+        <button popovertarget="compromissos"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-list"/></svg>Compromissos</button>
+        <button popovertarget="lancamento"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-plus"/></svg>Novo lançamento</button>
+        <button popovertarget="simulacao"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-chart"/></svg>Simulação</button>
+        <button popovertarget="passo"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-compass"/></svg>Próximo passo</button>
+        <button popovertarget="finance"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-bank"/></svg>Open Finance</button>
+    </nav>
+    <details class="mobile-nav">
+      <summary><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-menu"/></svg> Menu</summary>
+      <nav aria-label="Planejamento no celular"><a href="#conteudo" class="active" aria-current="page"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-home"/></svg>Visão geral</a>
+        <button popovertarget="compromissos"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-list"/></svg>Compromissos</button>
+        <button popovertarget="lancamento"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-plus"/></svg>Novo lançamento</button>
+        <button popovertarget="simulacao"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-chart"/></svg>Simulação</button>
+        <button popovertarget="passo"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-compass"/></svg>Próximo passo</button>
+        <button popovertarget="finance"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-bank"/></svg>Open Finance</button></nav>
+    </details>
+    <div class="side-bottom">
+      <section class="floor"><h2 class="eyebrow">Piso de caixa</h2><strong>R$ 300,00</strong><p>Valor mínimo reservado no plano.</p></section>
+      <button class="help inline-flex items-center gap-2" popovertarget="ajuda"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-help"/></svg>Ajuda e suporte</button>
+      <div class="profile flex items-center gap-2"><span>MC</span><div><b>Marina Costa</b><small>Conta de demonstração</small></div></div>
+    </div>
+  </aside>
+  <div class="workspace min-w-0">
+    <header class="top flex flex-wrap items-center justify-between gap-2">
+      <p class="review flex items-center gap-2"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-check"/></svg>Plano revisado <span>· 12 out 2026</span></p>
+      <div class="account flex items-center gap-4"><span>Conta de demonstração</span><button popovertarget="avisos" aria-label="Avisos do plano"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-bell"/></svg></button><b>Olá, Marina</b></div>
+    </header>
+    <main id="conteudo">
+      <div class="heading flex flex-wrap items-center justify-between gap-3">
+        <div><h1>Resumo do planejamento</h1><p>Período de 12 out a 11 nov 2026.</p></div>
+        <button class="button secondary" popovertarget="lancamento"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-plus"/></svg>Novo lançamento</button>
+      </div>
+      <section class="panel summary grid grid-cols-1 lg:grid-cols-5 gap-5" aria-label="Resumo da margem">
+        <div class="lg:col-span-3">
+          <h2 class="margin-title">Margem para uma nova saída</h2>
+          <p class="amount">R$ 300,00</p>
+          <p class="explain">Valor disponível sem baixar do piso de R$ 300,00, considerando as contas previstas nos próximos 30 dias.</p>
+          <div class="actions flex flex-wrap items-center gap-3">
+            <button class="button primary" popovertarget="simulacao"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-chart"/></svg>Simular uma saída</button>
+            <a class="text-action" href="#conta">Conferir cálculo <svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-arrow"/></svg></a>
+          </div>
+        </div>
+        <div id="conta" tabindex="-1" class="calc lg:col-span-2">
+          <h2>Conta da margem</h2>
+          <dl class="compact"><div><dt>Menor saldo previsto</dt><dd>R$ 600,00</dd></div><div><dt>Piso de caixa</dt><dd>− R$ 300,00</dd></div><div class="total"><dt>Margem disponível</dt><dd>R$ 300,00</dd></div></dl>
+          <p class="caption flex items-center gap-2"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-cal"/></svg>Menor saldo em 14 out, após o aluguel.</p>
+        </div>
+      </section>
+      <section class="panel metrics grid grid-cols-1" aria-label="Indicadores do período">
+        <div><h2 class="flex items-center gap-2"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-wallet"/></svg>Saldo próprio</h2><strong>R$ 2.000,00</strong><p>Saldo informado · sem crédito</p></div>
+        <div><h2 class="flex items-center gap-2"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-up"/></svg>Receitas confirmadas</h2><strong>R$ 3.000,00</strong><p>Salário previsto para 22 out</p></div>
+        <div><h2 class="flex items-center gap-2"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-receipt"/></svg>Despesas previstas</h2><strong>R$ 3.200,00</strong><p>Aluguel e fatura do cartão</p></div>
+      </section>
+      <div class="lower grid grid-cols-1 lg:grid-cols-5 gap-5">
+        <section class="panel lg:col-span-3">
+          <div class="flex flex-wrap items-center justify-between gap-2"><h2>Saldo previsto por dia</h2><button class="text-action" popovertarget="piso">Consultar piso <svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-arrow"/></svg></button></div>
+          <figure><picture><source media="(max-width: 600px)" srcset="assets/projecao-mobile.svg"><img class="w-full" src="assets/projecao.svg" width="620" height="172" alt="Saldo de R$ 2.000 em 12 out, R$ 600 em 14 out, R$ 3.600 em 22 out e R$ 1.800 de 6 a 11 nov. Piso de R$ 300."></picture>
+          <figcaption class="legend flex flex-wrap gap-4"><span><i></i>Plano original</span><span><i class="dashed"></i>Piso de caixa: R$ 300</span></figcaption></figure>
+        </section>
+        <section class="panel dates lg:col-span-2">
+          <h2>Próximas datas</h2>
+          <ul>
+            <li><time datetime="2026-10-14">14<br>out</time><div><b>Aluguel</b><small>Moradia · R$ 1.400,00</small></div></li>
+            <li><time datetime="2026-10-22">22<br>out</time><div><b>Salário</b><small>Confirmado · R$ 3.000,00</small></div></li>
+          </ul>
+          <button class="text-action" popovertarget="compromissos">Ver todos os compromissos <svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-arrow"/></svg></button>
+        </section>
+      </div>
+      <footer class="caption flex items-center gap-2"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-info"/></svg>Projeção até 11 nov 2026. Os valores podem mudar com novos dados e imprevistos.</footer>
+    </main>
+  </div>
+  <section id="compromissos" class="popover" popover aria-labelledby="titulo-compromissos">
+    <div class="flex items-center justify-between gap-3"><h2 id="titulo-compromissos">Compromissos financeiros</h2><button class="close" popovertarget="compromissos" popovertargetaction="hide" aria-label="Fechar"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-close"/></svg></button></div>
+    <ul class="records"><li><span>14 out · Aluguel</span><b>− R$ 1.400,00</b></li><li><span>22 out · Salário</span><b>+ R$ 3.000,00</b></li><li><span>27 out · Freelance <small>Receita incerta</small></span><b>+ R$ 400,00</b></li><li><span>6 nov · Fatura do cartão</span><b>− R$ 1.800,00</b></li></ul><p>O freelance fica fora da projeção até que o recebimento seja confirmado.</p>
+  </section>
+  <section id="lancamento" class="popover" popover aria-labelledby="titulo-lancamento">
+    <div class="flex items-center justify-between gap-3"><h2 id="titulo-lancamento">Prévia de lançamento</h2><button class="close" popovertarget="lancamento" popovertargetaction="hide" aria-label="Fechar"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-close"/></svg></button></div>
+    <p>O rascunho da conta de energia prevê uma despesa de <strong>R$ 180,00 em 16 de outubro</strong>.</p><p>Se ela entrar no plano, o menor saldo será de R$ 420,00 e a margem passará de R$ 300,00 para <strong>R$ 120,00</strong>.</p><p class="muted">Este rascunho ilustrativo está fora dos totais da visão geral.</p>
+  </section>
+  <section id="simulacao" class="popover" popover aria-labelledby="titulo-simulacao">
+    <div class="flex items-center justify-between gap-3"><h2 id="titulo-simulacao">Simular uma saída</h2><button class="close" popovertarget="simulacao" popovertargetaction="hide" aria-label="Fechar"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-close"/></svg></button></div>
+    <p>Quanto sobra se Marina pagar <strong>R$ 500,00</strong> pelo conserto do notebook em 13 de outubro?</p><dl class="compact"><div><dt>Menor saldo após o aluguel</dt><dd>R$ 100,00</dd></div><div><dt>Piso de caixa</dt><dd>R$ 300,00</dd></div><div><dt>Margem após a saída</dt><dd>R$ 0,00</dd></div></dl><p>Faltariam <strong>R$ 200,00</strong> para manter o piso. O plano original é preservado.</p>
+  </section>
+  <section id="passo" class="popover" popover aria-labelledby="titulo-passo">
+    <div class="flex items-center justify-between gap-3"><h2 id="titulo-passo">Planejar uma reserva</h2><button class="close" popovertarget="passo" popovertargetaction="hide" aria-label="Fechar"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-close"/></svg></button></div>
+    <p>Separando <strong>R$ 200,00</strong> hoje, o menor saldo previsto após o aluguel seria de R$ 400,00. Isso deixa R$ 100,00 acima do piso de caixa.</p>
+  </section>
+  <section id="finance" class="popover" popover aria-labelledby="titulo-finance">
+    <div class="flex items-center justify-between gap-3"><h2 id="titulo-finance">Open Finance</h2><button class="close" popovertarget="finance" popovertargetaction="hide" aria-label="Fechar"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-close"/></svg></button></div>
+    <p>No protótipo, Marina pode revisar o compartilhamento de saldo e movimentações do Banco Aurora. Nesta conta de demonstração, o saldo inicial foi informado manualmente.</p>
+  </section>
+  <section id="piso" class="popover" popover aria-labelledby="titulo-piso">
+    <div class="flex items-center justify-between gap-3"><h2 id="titulo-piso">Piso de caixa</h2><button class="close" popovertarget="piso" popovertargetaction="hide" aria-label="Fechar"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-close"/></svg></button></div>
+    <p>Marina reservou <strong>R$ 300,00</strong> como saldo mínimo para todo o período. Esse valor é descontado do menor saldo previsto ao calcular a margem.</p>
+  </section>
+  <section id="ajuda" class="popover" popover aria-labelledby="titulo-ajuda">
+    <div class="flex items-center justify-between gap-3"><h2 id="titulo-ajuda">Ajuda e suporte</h2><button class="close" popovertarget="ajuda" popovertargetaction="hide" aria-label="Fechar"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-close"/></svg></button></div>
+    <p>Confira a margem no resumo, consulte os saldos no gráfico e abra os compromissos para ver quais entradas e saídas compõem o plano.</p>
+  </section>
+  <section id="avisos" class="popover" popover aria-labelledby="titulo-avisos">
+    <div class="flex items-center justify-between gap-3"><h2 id="titulo-avisos">Avisos do plano</h2><button class="close" popovertarget="avisos" popovertargetaction="hide" aria-label="Fechar"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-close"/></svg></button></div>
+    <p>O plano foi revisado em 12 de outubro de 2026. O próximo compromisso é o aluguel de R$ 1.400,00 em 14 de outubro.</p>
+  </section>
+</body>
+</html>

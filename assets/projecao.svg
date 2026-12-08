@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 172">
+  <title>Saldo previsto por dia e piso de caixa de R$ 300</title>
+  <g fill="#59675c" font-family="Segoe UI,Arial,sans-serif" font-size="11">
+    <path d="M49 12H613" stroke="#d6d7ca"/><text x="1" y="15">4 mil</text>
+    <path d="M49 43H613" stroke="#d6d7ca"/><text x="1" y="46">3 mil</text>
+    <path d="M49 74H613" stroke="#d6d7ca"/><text x="1" y="77">2 mil</text>
+    <path d="M49 105H613" stroke="#d6d7ca"/><text x="1" y="108">1 mil</text>
+    <path d="M49 136H613" stroke="#d6d7ca"/><text x="1" y="139">0</text>
+    <text x="49" y="160" text-anchor="middle">12 out</text>
+    <text x="86.6" y="160" text-anchor="middle">14 out</text>
+    <text x="237" y="160" text-anchor="middle">22 out</text>
+    <text x="519" y="160" text-anchor="middle">6 nov</text>
+    <text x="613" y="160" text-anchor="end">11 nov</text>
+  </g>
+  <path d="M49 126.7H613" stroke="#305a40" stroke-dasharray="5 4"/>
+  <path d="M49 74H86.6V117.4H237V24.4H519V80.2H613" fill="none" stroke="#3a5043" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+  <circle cx="86.6" cy="117.4" r="4.5" fill="#3a5043"/>
+</svg>

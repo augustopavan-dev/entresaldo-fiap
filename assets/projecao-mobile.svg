@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 310 160">
+  <title>Saldo previsto por dia e piso de caixa de R$ 300</title>
+  <g fill="#59675c" font-family="Segoe UI,Arial,sans-serif" font-size="10">
+    <path d="M35 12H303" stroke="#d6d7ca"/><text x="1" y="15">4 mil</text>
+    <path d="M35 40H303" stroke="#d6d7ca"/><text x="1" y="43">3 mil</text>
+    <path d="M35 68H303" stroke="#d6d7ca"/><text x="1" y="71">2 mil</text>
+    <path d="M35 96H303" stroke="#d6d7ca"/><text x="1" y="99">1 mil</text>
+    <path d="M35 124H303" stroke="#d6d7ca"/><text x="1" y="127">0</text>
+    <text x="35" y="148" text-anchor="middle">12 out</text>
+    <text x="124.33" y="148" text-anchor="middle">22 out</text>
+    <text x="258.33" y="148" text-anchor="middle">6 nov</text>
+    <text x="303" y="148" text-anchor="end">11 nov</text>
+  </g>
+  <path d="M35 115.6H303" stroke="#305a40" stroke-dasharray="5 4"/>
+  <path d="M35 68H52.87V107.2H124.33V23.2H258.33V73.6H303" fill="none" stroke="#3a5043" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+  <circle cx="52.87" cy="107.2" r="4.5" fill="#3a5043"/>
+</svg>
